@@ -61,12 +61,12 @@ Public-project descriptions are sourced from local checkouts of public repositor
 
 ## License and notices
 
-Copyright © 2026 Tuan Kiet Tran. Portfolio application code is available under the [MIT License](LICENSE).
+Copyright © 2026 Tuan Kiet Tran. Portfolio application code is available under the [MIT-NC License](LICENSE).
 
 Runtime dependencies:
 
-- [React](https://github.com/facebook/react) — MIT
-- [Three.js](https://github.com/mrdoob/three.js) — MIT
-- [Vite](https://github.com/vitejs/vite) — MIT
+- [React](https://github.com/facebook/react) — MIT-NC
+- [Three.js](https://github.com/mrdoob/three.js) — MIT-NC
+- [Vite](https://github.com/vitejs/vite) — MIT-NC
 
 The GPU corridor benchmark is original procedural shader code depicting an industrial passage with converging walls, floor lanes, ceiling panels, and lighting. It is **not a DOOM game** and includes no Doom engine code, proprietary Doom WAD, Freedoom WAD, textures, sounds, models, or third-party game assets. Google Fonts are requested by CSS with system-font fallbacks; no font binaries are redistributed in this repository.
