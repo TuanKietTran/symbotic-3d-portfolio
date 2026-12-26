@@ -61,7 +61,7 @@ Public-project descriptions are sourced from local checkouts of public repositor
 
 ## License and notices
 
-Copyright © 2026 Tuan Kiet Tran. Portfolio application code is available under the [MIT License](LICENSE).
+Copyright © 2026 Tuan Kiet Tran. Portfolio application code is available under the [MIT-NC License (non-commercial)](LICENSE).
 
 Runtime dependencies:
 
